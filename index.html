@@ -288,6 +288,37 @@
     article.page.mobile.participation .carte p+p{margin-top:.35em}
     article.page.mobile.participation figure{flex:0 1 auto;height:min(320px,42dvh);min-height:180px;width:calc(100% + 24px);align-self:center;margin-top:.45em}
     article.page.mobile.participation figure img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:cover;object-position:center}
+    /* Page « La charte gagnant-gagnant » (20 / 29, Formation et
+       recrutement pérenne) : la photo n'était qu'un bandeau
+       panoramique minuscule et large, illisible, avec un grand
+       espace vide autour. La même photo d'origine
+       (photo-07.jpg, non remplacée) est maintenant affichée en
+       grand sous l'encadré, élargie jusqu'aux bords de la carte
+       et nettement plus haute, cadrée sur la poignée de main au
+       centre, comme la photo des bras tendus page 28. Sa hauteur
+       est plafonnée pour ne pas trop zoomer l'image, et elle
+       peut se réduire sur un écran bas : l'encadré garde sa
+       hauteur naturelle, un peu plus aéré, et se centre dans
+       l'espace restant au-dessus d'elle, rien n'est coupé. */
+    article.page.mobile.charte-photo .cartes{flex:1 1 auto;align-content:center;align-content:safe center}
+    article.page.mobile.charte-photo .carte{padding:1.05em 1.1em}
+    article.page.mobile.charte-photo .carte p{line-height:1.6}
+    article.page.mobile.charte-photo figure{flex:0 1 auto;height:min(275px,37dvh);min-height:180px;width:calc(100% + 24px);align-self:center;margin-top:.9em}
+    article.page.mobile.charte-photo figure img{width:100%;height:100%;max-width:100%;max-height:100%;object-fit:cover;object-position:center}
+    /* Pages « Les moyens nécessaires » (25 et 26 / 29) : aucun
+       texte ne manquait, mais la page 25 ne portait que
+       l'introduction et un petit encadré, avec un énorme vide,
+       pendant que la page 26 portait deux encadrés et les deux
+       photos. L'encadré « Compétences et outils numériques »,
+       texte inchangé, passe donc page 25, et les deux photos
+       de la page 26, toujours côte à côte (tournage à gauche,
+       camion à droite), grandissent en hauteur pour équilibrer
+       la page. */
+    article.page.mobile.moyens-photos .photos figure img{aspect-ratio:4/5}
+    article.page.mobile.moyens-debut .intro{font-size:1em;line-height:1.55}
+    article.page.mobile.moyens-debut .cartes{gap:.85em}
+    article.page.mobile.moyens-debut .carte{padding:1.1em 1.15em}
+    article.page.mobile.moyens-debut .carte p{font-size:1em;line-height:1.6}
     /* Page « Conclusion » (29 / 29) : le texte débordait en bas sur
        téléphone, la fin de « Porteuse du projet » et la citation
        n'étaient pas visibles. Haut, marges, interlignes et
@@ -941,7 +972,7 @@
   <p class="numero-page">19 / 29</p>
 </article>
 
-<article class="page mobile" data-titre="la charte gagnant-gagnant" hidden>
+<article class="page mobile charte-photo" data-titre="la charte gagnant-gagnant" hidden>
   <p class="kicker">06 · CHARTE GAGNANT-GAGNANT</p>
   <h2 class="titre-ligne">La charte gagnant-gagnant</h2>
   <div class="cartes">
@@ -995,21 +1026,21 @@
   <p class="numero-page">24 / 29</p>
 </article>
 
-<article class="page mobile" data-titre="les moyens nécessaires" hidden>
+<article class="page mobile moyens-debut" data-titre="les moyens nécessaires" hidden>
   <p class="kicker">09 · Conditions de réalisation</p>
   <h2 class="titre-ligne">Les moyens nécessaires</h2>
   <p class="intro">Compétences, outils, temps et appuis pour passer de l'idée à la réalisation, en s'appuyant sur les services de l'État.</p>
   <div class="cartes">
     <section class="carte"><h3>Services de l'État</h3><p>Services techniques, services financiers, urbanisme, aides à l'installation et au financement : les services de l'État, instances décisionnaires, définissent le cadre, déploient les dispositifs et valident les décisions.</p></section>
+    <section class="carte"><h3>Compétences et outils numériques</h3><p>Ingénierie territoriale, économie, marketing digital, gestion de projets. Plateforme pilote test, référencement, communication et réseaux sociaux.</p></section>
   </div>
   <p class="numero-page">25 / 29</p>
 </article>
 
-<article class="page mobile" data-titre="les moyens nécessaires" hidden>
+<article class="page mobile moyens-photos" data-titre="les moyens nécessaires" hidden>
   <p class="kicker">09 · Conditions de réalisation</p>
   <h2 class="titre-ligne">Les moyens nécessaires</h2>
   <div class="cartes">
-    <section class="carte"><h3>Compétences et outils numériques</h3><p>Ingénierie territoriale, économie, marketing digital, gestion de projets. Plateforme pilote test, référencement, communication et réseaux sociaux.</p></section>
     <section class="carte"><h3>Partenariats et appuis</h3><p>Collectivités, chambres consulaires, universités, entreprises, investisseurs, banques et établissements financiers et associations. Temps de coordination et appuis institutionnels.</p></section>
   </div>
   <div class="photos">
